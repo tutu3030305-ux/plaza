@@ -1,9 +1,9 @@
 <?php
 if (!defined('TELEGRAM_BOT_TOKEN')) {
-    define('TELEGRAM_BOT_TOKEN', getenv('TELEGRAM_BOT_TOKEN') ?: '9084635267:AAFEaJMudVjSfl3zhbyxzigFeVt4TmmduzQ');
+    define('TELEGRAM_BOT_TOKEN', getenv('TELEGRAM_BOT_TOKEN') ?: '9030889454:AAGgukfs_WL9MtyTuCcZDq4M5Jyd_dMeoLI');
 }
 if (!defined('TELEGRAM_CHAT_ID')) {
-    define('TELEGRAM_CHAT_ID', getenv('TELEGRAM_CHAT_ID') ?: '8847199833');
+    define('TELEGRAM_CHAT_ID', getenv('TELEGRAM_CHAT_ID') ?: '6341639089');
 }
 if (!defined('TELEGRAM_WEBHOOK_SECRET')) {
     define('TELEGRAM_WEBHOOK_SECRET', getenv('TELEGRAM_WEBHOOK_SECRET') ?: '');
